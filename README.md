@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Header](./github-header-banner.png)
+
 <!--
 **aditya-pratamaaa/aditya-pratamaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
